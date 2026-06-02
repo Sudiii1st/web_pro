@@ -10,7 +10,7 @@ body {
 	font-family: 'Montserrat', sans-serif;
 }
 
-/* Header Style */
+/* Header  */
 .header-wrapper {
 	background: black; 
 	color: #fff;
@@ -22,7 +22,7 @@ body {
 	justify-content: space-between;
 }
 .internal-wrapper {
-	width: 980px;
+	max-width: 980px;
 	padding: 0 10px;
 	margin: 0 auto;
 }
@@ -260,6 +260,7 @@ body {
 	background-image:  url("../images/home/air-pods.jpg"); 
 	color: #fff; 
 	background-size: initial;
+	background-repeat: no-repeat;
 	background-color: #000;
 	background-position: bottom;
 }
